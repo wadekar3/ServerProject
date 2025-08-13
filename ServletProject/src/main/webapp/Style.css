@@ -1,0 +1,47 @@
+@charset "UTF-8";
+/* Style for the body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6; /* Light gray background */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Style for the container */
+.container {
+    background-color: #fff; /* White background */
+    padding: 20px; /* Padding inside the container */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Drop shadow */
+    width: 300px; /* Fixed width */
+    text-align: center; /* Centered text */
+    animation: slideIn 1.5s ease-out; /* Apply the slideIn animation */
+}
+
+/* Style for the heading */
+.container h2 {
+    margin: 0 0 10px; /* Bottom margin */
+    color: #333; /* Dark gray color */
+}
+
+/* Style for the paragraphs */
+.container p {
+    margin: 5px 0; /* Top and bottom margins */
+    color: #555; /* Medium gray color */
+}
+
+/* Animation for sliding in */
+@keyframes slideIn {
+    from {
+        opacity: 0; /* Start fully transparent */
+        transform: translateY(50px); /* Start 50px below */
+    }
+    to {
+        opacity: 1; /* End fully visible */
+        transform: translateY(0); /* End in the original position */
+    }
+}
